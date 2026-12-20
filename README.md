@@ -56,7 +56,7 @@ I'm **NotAstraPlayz**, a developer and tech content creator passionate about bui
     <img width="49%" src="https://github-stats-extended.vercel.app/api?username=notastraplayzz&show_icons=true&theme=dark&hide_border=true" alt="NotAstraPlayz GitHub Statistics" />
   </a>
   <a href="https://github.com/notastraplayzz">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=notastraplayzz&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="NotAstraPlayz Top Languages" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=notastraplayzz&layout=compact&theme=dark&hide_border=true&langs_count=11" alt="NotAstraPlayz Top Languages" />
   </a>
 </p>
 
