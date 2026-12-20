@@ -9,7 +9,7 @@ Building hosting panels, automation tools, and modern server management solution
 [![GitHub](https://img.shields.io/badge/GitHub-NotAstraPlayz-181717?style=for-the-badge&logo=github)](https://github.com/notastraplayzz)
 [![YouTube](https://img.shields.io/badge/YouTube-NotAstraPlayz-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@NotAstraPlayz)
 [![Atyro Cloud](https://img.shields.io/badge/Astra_Cloud-FF8C00?style=for-the-badge&logo=cloudflare&logoColor=white)](https:/astra.cloud)
-[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/P6TCtRXhUG)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord)](https://discord.gg/AYGttjVnkN)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=notastraplayz&style=flat-square&color=orange&label=PROFILE+VIEWS)
 
