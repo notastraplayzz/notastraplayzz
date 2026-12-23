@@ -48,6 +48,8 @@ I'm **NotAstraPlayz**, a developer and tech content creator passionate about bui
 - 🖥️ **[AVM Panel](https://github.com/notastraplayzz/avm-panel)** — Virtual machine management panel for VPS hosting.
 - 🎮 **[AMCPanel](https://github.com/notastraplayzz/amc-panel)** — Minecraft server hosting panel.
 - 🔧 **[Blueprint Installer](https://github.com/notastraplayzz/blueprint)** — Pterodactyl Blueprint and addon installation tools.
+hosting and VPS management.
+- 🖥️ **[ALPM Panel](https://github.com/astralabss/alpm)** — Virtual machine management panel for VPS hosting.hosting and VPS management.
 
 ## 📊 GitHub Statistics
 
